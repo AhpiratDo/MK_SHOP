@@ -45,7 +45,10 @@
             <li class="nav-item">
               <router-link class="nav-link" to="/login">Login</router-link>
             </li>
-          
+            <li class="nav-item">
+              <router-link class="nav-link" to="#">Logout</router-link>
+            </li>
+
           </template>
 
         </ul>
